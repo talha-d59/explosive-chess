@@ -64,7 +64,7 @@ export const GameProvider = ({ children }) => {
   // Always use explosive chess rules
   const [isExplosiveMode] = useState(true)
 
-  const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:5000"
+  const API_BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:5000"
 
   // Chess piece Unicode characters
   const PIECES = {
