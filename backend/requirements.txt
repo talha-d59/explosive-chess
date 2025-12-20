@@ -1,0 +1,6 @@
+gunicorn==21.2.0
+flask==3.0.0
+flask-cors==4.0.0
+python-chess==1.999
+torch>=2.1.0
+numpy<2.0.0
